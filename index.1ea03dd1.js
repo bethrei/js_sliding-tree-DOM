@@ -1,0 +1,2 @@
+var e=document.querySelectorAll("li"),r=!0,t=!1,n=void 0;try{for(var a,l=e[Symbol.iterator]();!(r=(a=l.next()).done);r=!0){var d=a.value,i=document.createElement("span");i.append(d.firstChild.data.trim()),d.firstChild.remove(),d.prepend(i)}}catch(e){t=!0,n=e}finally{try{r||null==l.return||l.return()}finally{if(t)throw n}}document.querySelector(".tree").addEventListener("click",function(e){var r=e.target;if("SPAN"===r.tagName){var t=r.parentNode.querySelector("ul");t.hidden=!t.hidden}});
+//# sourceMappingURL=index.1ea03dd1.js.map
